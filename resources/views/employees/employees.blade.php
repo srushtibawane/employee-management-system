@@ -141,6 +141,10 @@
                         
                     </tbody>
                 </table>
+                
+                <div class="mt-6 pt-4">
+                    {{ $employees->links() }}
+                </div>
             </div>
         </div>
     </div>

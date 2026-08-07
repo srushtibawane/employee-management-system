@@ -16,7 +16,7 @@ class EmployeeController extends Controller
     {
         if (Auth::check()) {
 
-            $employees = Employee::all();
+            $employees = Employee::latest()->simplePaginate(5);
 
             return view('employees.employees', [
                 'pageTitle' => 'Employees',

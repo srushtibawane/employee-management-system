@@ -198,10 +198,9 @@
                                 Employees
                             </h2>
 
-                            <button
-                                class="bg-teal-600 hover:bg-teal-700 text-white px-5 py-2 rounded-lg transition">
+                            <a class="bg-teal-600 hover:bg-teal-700 text-white px-5 py-2 rounded-lg transition" href="{{ route('employees') }}">
                                 View All
-                            </button>
+                            </a>
 
                         </div>
 
@@ -243,14 +242,8 @@
                                             <a href="{{ route('employees.show', $employee)}}"
                                                 class="text-blue-600 hover:underline">
                                                 View
-                                        </a>
+                                            </a>
 
-
-                                            {{-- <a href="{{ route('employees.show', $employee) }}"
-                                class="text-blue-600 hover:text-blue-800"
-                                title="View">
-                                    <i class="fas fa-eye"></i>
-                                </a> --}}
                                         </td>
 
                                     </tr>
