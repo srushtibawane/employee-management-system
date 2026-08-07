@@ -11,7 +11,7 @@
                 Employee Details
             </h1>
 
-            <a href="{{ route('employees') }}"
+            <a href="{{ url()->previous() }}"
                 class="bg-gray-700 text-white px-5 py-2 rounded-lg hover:bg-gray-800 transition">
                 ← Back
             </a>

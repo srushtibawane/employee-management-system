@@ -200,7 +200,7 @@
 
                             <button
                                 class="bg-teal-600 hover:bg-teal-700 text-white px-5 py-2 rounded-lg transition">
-                                Add Employee
+                                View All
                             </button>
 
                         </div>
@@ -225,71 +225,37 @@
                                 </thead>
 
                                 <tbody>
-
+                                    @foreach ($employees as $employee)
                                     <tr
                                         class="border-b hover:bg-gray-50 transition">
 
-                                        <td class="py-4">Rajat Bawane</td>
-                                        <td>Development</td>
+                                        <td class="py-4">{{ $employee->name }}</td>
+                                        <td>{{ $employee->department }}</td>
 
                                         <td>
                                             <span
                                                 class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm">
-                                                Active
+                                                {{ $employee->status }}
                                             </span>
                                         </td>
 
                                         <td>
-                                            <button
+                                            <a href="{{ route('employees.show', $employee)}}"
                                                 class="text-blue-600 hover:underline">
                                                 View
-                                            </button>
+                                        </a>
+
+
+                                            {{-- <a href="{{ route('employees.show', $employee) }}"
+                                class="text-blue-600 hover:text-blue-800"
+                                title="View">
+                                    <i class="fas fa-eye"></i>
+                                </a> --}}
                                         </td>
 
                                     </tr>
-
-                                    <tr
-                                        class="border-b hover:bg-gray-50 transition">
-
-                                        <td class="py-4">Aman Sharma</td>
-                                        <td>HR</td>
-
-                                        <td>
-                                            <span
-                                                class="bg-yellow-100 text-yellow-600 px-3 py-1 rounded-full text-sm">
-                                                Leave
-                                            </span>
-                                        </td>
-
-                                        <td>
-                                            <button
-                                                class="text-blue-600 hover:underline">
-                                                View
-                                            </button>
-                                        </td>
-
-                                    </tr>
-
-                                    <tr class="hover:bg-gray-50 transition">
-
-                                        <td class="py-4">Priya Verma</td>
-                                        <td>Finance</td>
-
-                                        <td>
-                                            <span
-                                                class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm">
-                                                Active
-                                            </span>
-                                        </td>
-
-                                        <td>
-                                            <button
-                                                class="text-blue-600 hover:underline">
-                                                View
-                                            </button>
-                                        </td>
-
-                                    </tr>
+                                    @endforeach
+                                    
 
                                 </tbody>
 

@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Models\User;
+use App\Models\Employee;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 
@@ -41,8 +42,12 @@ class UserController extends Controller
 
     public function dashboardPage(){
       if(Auth::check()){
+
+          $employees = Employee::all();
+           
            return view('dashboard.dashboard',[
-               'pageTitle' => 'Dashboard'
+               'pageTitle' => 'Dashboard',
+               'employees' => $employees
            ]);
       }else{
            return redirect()->route('signin');
