@@ -23,7 +23,7 @@ class UserController extends Controller
          }
     }
 
-    public function signin(Request $request){
+    public function login(Request $request){
        $credentials = $request->validate([
             'email' => 'required|email',
             'password' => 'required'
@@ -50,7 +50,7 @@ class UserController extends Controller
                'employees' => $employees
            ]);
       }else{
-           return redirect()->route('signin');
+           return redirect()->route('login');
       }
     }
 
@@ -60,7 +60,7 @@ class UserController extends Controller
                'pageTitle' => 'Attendance'
            ]);
       }else{
-           return redirect()->route('signin');
+           return redirect()->route('login');
       }
     }
 
@@ -70,7 +70,7 @@ class UserController extends Controller
                'pageTitle' => 'Payroll'
            ]);
       }else{
-           return redirect()->route('signin');
+           return redirect()->route('login');
       }
     }
 
@@ -80,7 +80,8 @@ class UserController extends Controller
                'pageTitle' => 'Leave'
            ]);
       }else{
-           return redirect()->route('signin');
+           return redirect()->route('login
+           +');
       }
     }
 
@@ -90,12 +91,12 @@ class UserController extends Controller
                'pageTitle' => 'Settings'
            ]);
       }else{
-           return redirect()->route('signin');
+           return redirect()->route('login');
       }
     }
 
     public function logout(){
       Auth::logout();
-      return view('auth.signin');
+      return view('auth.login');
     }
 }

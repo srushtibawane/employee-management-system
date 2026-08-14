@@ -12,8 +12,8 @@ Route::post('registerSave',[UserController::class,'register'])->name('registerSa
 
 
 
-Route::view('signin','auth.signin')->name('signin');
-Route::post('loginMatch',[UserController::class,'signin'])->name('loginMatch');
+Route::view('login','auth.login')->name('login');
+Route::post('loginMatch',[UserController::class,'login'])->name('loginMatch');
             // route                             Method
 
 

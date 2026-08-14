@@ -109,11 +109,11 @@
                 </div>
                 @endif
 
-                <!-- signup Link -->
+                <!-- login Link -->
                 <p class="text-center text-sm text-gray-600">
                     Already have an account?
-                    <a href="/signin" class="text-teal-600 font-medium hover:underline">
-                        Sign In
+                    <a href="/login" class="text-teal-600 font-medium hover:underline">
+                        Login
                     </a>
                 </p>
 

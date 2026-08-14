@@ -35,7 +35,7 @@
     <div class="w-[380px] max-w-[90%] bg-white p-8 rounded shadow-xl">
         
         <h2 class="text-center text-3xl font-semibold text-gray-800 mb-6">
-            <i class="fa-solid fa-user mr-2"></i> Sign In
+            <i class="fa-solid fa-user mr-2"></i> Login
         </h2>
 
         <form action="{{ route('loginMatch') }}" method="POST">
@@ -71,12 +71,12 @@
                 Forgot Password?
             </a>
 
-            <!-- Sign In Button -->
+            <!-- Login Button -->
             <button
                 type="submit"
                 class="w-full bg-teal-600 hover:bg-teal-700 text-white py-3 rounded mb-4 transition"
             >
-                SIGN IN
+                LOGIN
             </button>
 
             @if ($errors->any())
@@ -91,11 +91,11 @@
                 </div>
             @endif
 
-            <!-- signup Link -->
+            <!-- register Link -->
             <p class="text-center text-sm text-gray-600">
                 Don't have an account?
                 <a href="/register" class="text-teal-600 font-medium hover:underline">
-                    Sign Up
+                   Register
                 </a>
             </p>
 
